@@ -191,14 +191,17 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -212,4 +215,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
