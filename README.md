@@ -193,22 +193,26 @@
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
