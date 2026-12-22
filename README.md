@@ -62,6 +62,7 @@
 | [0239-sliding-window-maximum](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
+| [0502-ipo](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0502-ipo/) | Hard |
 | [0621-task-scheduler](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0704-binary-search](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0704-binary-search/) | Easy |
@@ -84,6 +85,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0295-find-median-from-data-stream](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0502-ipo](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0502-ipo/) | Hard |
 | [0621-task-scheduler](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0767-reorganize-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0767-reorganize-string/) | Medium |
@@ -313,6 +315,7 @@
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0502-ipo](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0502-ipo/) | Hard |
 | [0621-task-scheduler](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0767-reorganize-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0767-reorganize-string/) | Medium |
@@ -333,6 +336,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0502-ipo](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0502-ipo/) | Hard |
 | [0621-task-scheduler](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0767-reorganize-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0767-reorganize-string/) | Medium |
