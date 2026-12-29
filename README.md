@@ -76,6 +76,7 @@
 | [0739-daily-temperatures](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [0994-rotting-oranges](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1046-last-stone-weight](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/1046-last-stone-weight/) | Easy |
@@ -137,6 +138,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0695-max-area-of-island](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
+| [0994-rotting-oranges](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -310,6 +312,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0695-max-area-of-island](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
+| [0994-rotting-oranges](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
