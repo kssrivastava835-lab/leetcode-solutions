@@ -14,6 +14,7 @@
 | [0567-permutation-in-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0621-task-scheduler](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
+| [0721-accounts-merge](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0767-reorganize-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0767-reorganize-string/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## String
@@ -26,6 +27,7 @@
 | [0394-decode-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0394-decode-string/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [0721-accounts-merge](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0767-reorganize-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0767-reorganize-string/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Sliding Window
@@ -72,6 +74,7 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0695-max-area-of-island](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0704-binary-search/) | Easy |
+| [0721-accounts-merge](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0735-asteroid-collision](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -268,6 +271,7 @@
 | [0572-subtree-of-another-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0695-max-area-of-island](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
+| [0721-accounts-merge](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -312,6 +316,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0695-max-area-of-island](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
+| [0721-accounts-merge](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0994-rotting-oranges](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
@@ -342,6 +347,7 @@
 | [0502-ipo](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0502-ipo/) | Hard |
 | [0621-task-scheduler](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
+| [0721-accounts-merge](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0767-reorganize-string](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0767-reorganize-string/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Quickselect
@@ -375,6 +381,7 @@
 | [0130-surrounded-regions](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0695-max-area-of-island](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
+| [0721-accounts-merge](https://github.com/kssrivastava835-lab/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
